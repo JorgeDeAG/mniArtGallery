@@ -21,10 +21,12 @@
 <header id="hud" hidden>
   <div id="sala-actual" aria-live="polite"></div>
   <nav id="hud-botones">
+    <button id="btn-colecciones" type="button">Galerías</button>
     <button id="btn-salas" type="button">Salas</button>
     <button id="btn-2d" type="button">Ver en 2D</button>
     <button id="btn-ayuda" type="button">Ayuda</button>
   </nav>
+  <div id="menu-colecciones" hidden></div>
   <div id="menu-salas" hidden></div>
   <div id="carga" hidden><span id="carga-texto">Cargando obras…</span><div id="carga-barra"><div id="carga-relleno"></div></div></div>
 </header>
@@ -34,8 +36,9 @@
 <section id="portada">
   <div class="portada-caja">
     <p class="portada-marca">María Nedelkova Ivanova</p>
-    <h1>Galería de María Nedelkova Ivanova</h1>
-    <p>Cuatro salas —bodegones, paisajes, retratos y modelo al natural— para
+    <h1 id="portada-titulo">Galería de María Nedelkova Ivanova</h1>
+    <nav id="colecciones-portada" aria-label="Elegir galería"></nav>
+    <p id="portada-descripcion">Cuatro salas —bodegones, paisajes, retratos y modelo al natural— para
        recorrer en primera persona, como en un museo.</p>
     <p class="portada-controles" id="texto-controles">
       Escritorio: haz clic para mirar con el ratón, muévete con
@@ -53,7 +56,8 @@
 
 <section id="vista-2d" hidden aria-label="Obras en 2D">
   <header class="vista2d-cabecera">
-    <h2>Obras</h2>
+    <h2 id="vista2d-titulo">Obras</h2>
+    <nav id="colecciones-2d" aria-label="Elegir galería"></nav>
     <div id="filtros-2d" role="group" aria-label="Filtrar por sala"></div>
     <button id="btn-cerrar-2d" type="button">Volver a la galería 3D</button>
   </header>
@@ -73,6 +77,7 @@
     <li><strong>Escritorio:</strong> clic en la escena para capturar el ratón y mirar; <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> o flechas para andar; <kbd>Mayús</kbd> para correr; <kbd>Esc</kbd> para soltar el ratón.</li>
     <li><strong>Móvil:</strong> joystick izquierdo para andar y arrastra con el dedo para mirar. También puedes tocar el suelo para ir a ese punto.</li>
     <li><strong>Salas:</strong> el botón «Salas» te lleva directamente a cada sala.</li>
+    <li><strong>Galerías:</strong> el botón «Galerías» cambia entre la galería principal y el Archivo 2023, con la colección original completa.</li>
     <li><strong>Obras:</strong> toca un cuadro para ver su ficha; «Ver en 2D» muestra el listado completo.</li>
   </ul>
   <button id="ayuda-cerrar" type="button" class="principal">Entendido</button>

@@ -20,11 +20,30 @@
       "nombre": "Modelo al natural"
     }
   ],
+  "colecciones": [
+    {
+      "id": "principal",
+      "nombre": "Galería principal",
+      "descripcion": "Selección que enlazará la web de María Nedelkova Ivanova.",
+      "provisional": true,
+      "nota": "Selección provisional pendiente de María: de momento incluye todas las obras. Cuando decida la selección final, se quita «principal» de la lista «colecciones» de las obras que no entren; seguirán en «archivo-2023»."
+    },
+    {
+      "id": "archivo-2023",
+      "nombre": "Archivo 2023",
+      "descripcion": "La galería original completa: las 50 obras catalogadas en 2023, tal cual, para que no se pierda.",
+      "provisional": false
+    }
+  ],
   "obras": [
     {
       "titulo": "La Ermita",
       "fichero": "ermita.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2222,
       "alto": 3102,
       "tecnica": "",
@@ -35,6 +54,10 @@
       "titulo": "Cerro del Telégrafo 1",
       "fichero": "cerro1.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 1936,
       "alto": 2748,
       "tecnica": "",
@@ -45,6 +68,10 @@
       "titulo": "Cerro del Telégrafo 2",
       "fichero": "cerro2.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2205,
       "alto": 3086,
       "tecnica": "",
@@ -55,6 +82,10 @@
       "titulo": "Casa en el lago",
       "fichero": "casaLago.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3120,
       "alto": 2041,
       "tecnica": "",
@@ -65,6 +96,10 @@
       "titulo": "Paisaje invernal",
       "fichero": "invierno.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2355,
       "alto": 1539,
       "tecnica": "",
@@ -75,6 +110,10 @@
       "titulo": "Paisaje invernal 2",
       "fichero": "invierno2.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2932,
       "alto": 1880,
       "tecnica": "",
@@ -85,6 +124,10 @@
       "titulo": "Lago",
       "fichero": "lago.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3836,
       "alto": 2469,
       "tecnica": "",
@@ -95,6 +138,10 @@
       "titulo": "Playa",
       "fichero": "playa.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3768,
       "alto": 2436,
       "tecnica": "",
@@ -105,6 +152,10 @@
       "titulo": "Postes teléfono",
       "fichero": "postes.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2398,
       "alto": 3613,
       "tecnica": "",
@@ -115,6 +166,10 @@
       "titulo": "Mujer tumbada",
       "fichero": "tumbada.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 1440,
       "alto": 1795,
       "tecnica": "",
@@ -125,6 +180,10 @@
       "titulo": "Cerezas",
       "fichero": "cerezas.jpg",
       "sala": "bodegones",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -135,6 +194,10 @@
       "titulo": "Martín 1",
       "fichero": "martin1.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -145,6 +208,10 @@
       "titulo": "Martín 2",
       "fichero": "martin2.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -155,6 +222,10 @@
       "titulo": "Sofía 1",
       "fichero": "sofia1.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -165,6 +236,10 @@
       "titulo": "Sofía 2",
       "fichero": "sofia2.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -175,6 +250,10 @@
       "titulo": "Leia",
       "fichero": "leia.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3783,
       "alto": 3024,
       "tecnica": "",
@@ -185,6 +264,10 @@
       "titulo": "Retrato 1",
       "fichero": "retrato1.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -195,6 +278,10 @@
       "titulo": "Retrato 2",
       "fichero": "retrato2.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -205,6 +292,10 @@
       "titulo": "Retrato 3",
       "fichero": "retrato3.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -215,6 +306,10 @@
       "titulo": "Retrato 4",
       "fichero": "retrato4.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -225,6 +320,10 @@
       "titulo": "Retrato 5",
       "fichero": "retrato5.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -235,6 +334,10 @@
       "titulo": "Retrato 6",
       "fichero": "retrato6.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -245,6 +348,10 @@
       "titulo": "Retrato 7",
       "fichero": "retrato7.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -255,6 +362,10 @@
       "titulo": "Retrato 8",
       "fichero": "retrato8.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -265,6 +376,10 @@
       "titulo": "Retrato 9",
       "fichero": "retrato9.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -275,6 +390,10 @@
       "titulo": "Retrato 10",
       "fichero": "retrato10.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -285,6 +404,10 @@
       "titulo": "Retrato 11",
       "fichero": "retrato11.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -295,6 +418,10 @@
       "titulo": "Retrato 12",
       "fichero": "retrato12.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2623,
       "alto": 3025,
       "tecnica": "",
@@ -305,6 +432,10 @@
       "titulo": "Rali",
       "fichero": "rali.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -315,6 +446,10 @@
       "titulo": "Angel",
       "fichero": "angel.jpg",
       "sala": "retratos",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2622,
       "alto": 3497,
       "tecnica": "",
@@ -325,6 +460,10 @@
       "titulo": "Playa 2",
       "fichero": "playa2.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 4032,
       "alto": 3024,
       "tecnica": "",
@@ -335,6 +474,10 @@
       "titulo": "Playa 3",
       "fichero": "playa3.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2244,
       "alto": 2244,
       "tecnica": "",
@@ -345,6 +488,10 @@
       "titulo": "Modelo 1",
       "fichero": "modelo1.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 3780,
       "tecnica": "",
@@ -355,6 +502,10 @@
       "titulo": "Modelo 2",
       "fichero": "modelo2.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 4032,
       "alto": 3024,
       "tecnica": "",
@@ -365,6 +516,10 @@
       "titulo": "Modelo 3",
       "fichero": "modelo3.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3629,
       "alto": 2749,
       "tecnica": "",
@@ -375,6 +530,10 @@
       "titulo": "Modelo 4",
       "fichero": "modelo4.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -385,6 +544,10 @@
       "titulo": "Modelo 5",
       "fichero": "modelo5.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2803,
       "alto": 3939,
       "tecnica": "",
@@ -395,6 +558,10 @@
       "titulo": "Modelo 6",
       "fichero": "modelo6.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 4032,
       "alto": 3024,
       "tecnica": "",
@@ -405,6 +572,10 @@
       "titulo": "Modelo 7",
       "fichero": "modelo7.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3527,
       "alto": 2591,
       "tecnica": "",
@@ -415,6 +586,10 @@
       "titulo": "Modelo 8",
       "fichero": "modelo8.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 4032,
       "alto": 3024,
       "tecnica": "",
@@ -425,6 +600,10 @@
       "titulo": "Modelo 9",
       "fichero": "modelo9.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2328,
       "alto": 3017,
       "tecnica": "",
@@ -435,6 +614,10 @@
       "titulo": "Modelo 10",
       "fichero": "modelo10.JPG",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2690,
       "alto": 2919,
       "tecnica": "",
@@ -445,6 +628,10 @@
       "titulo": "Modelo 11",
       "fichero": "modelo11.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 3024,
       "tecnica": "",
@@ -455,6 +642,10 @@
       "titulo": "Modelo 12",
       "fichero": "modelo12.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 3024,
       "tecnica": "",
@@ -465,6 +656,10 @@
       "titulo": "Modelo 13",
       "fichero": "modelo13.jpg",
       "sala": "modelo",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3807,
       "alto": 2534,
       "tecnica": "",
@@ -475,6 +670,10 @@
       "titulo": "Pájaros",
       "fichero": "pajaros.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 4012,
       "alto": 2680,
       "tecnica": "",
@@ -485,6 +684,10 @@
       "titulo": "Fruta",
       "fichero": "fruta.jpg",
       "sala": "bodegones",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3432,
       "alto": 2944,
       "tecnica": "",
@@ -495,6 +698,10 @@
       "titulo": "Fruta 2",
       "fichero": "fruta2.jpg",
       "sala": "bodegones",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3384,
       "alto": 2448,
       "tecnica": "",
@@ -505,6 +712,10 @@
       "titulo": "Fruta 3",
       "fichero": "fruta3.jpg",
       "sala": "bodegones",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 3024,
       "alto": 4032,
       "tecnica": "",
@@ -515,6 +726,10 @@
       "titulo": "Ventana",
       "fichero": "ventana.jpg",
       "sala": "paisajes",
+      "colecciones": [
+        "principal",
+        "archivo-2023"
+      ],
       "ancho": 2792,
       "alto": 1952,
       "tecnica": "",

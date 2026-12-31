@@ -1,6 +1,6 @@
 // Galería 3D de María Nedelkova Ivanova — Three.js sin build.
 // El catálogo vive en obras.json: añadir una obra es subir la foto a
-// images/ y añadir una entrada con título, fichero y sala.
+// images/ y añadir una entrada con título, fichero, sala y colecciones.
 import * as THREE from "three";
 
 const $ = (id) => document.getElementById(id);
@@ -19,6 +19,8 @@ const PUERTA = 1.25;      // semiancho del hueco de puerta
 const OJO = 1.65;
 
 let catalogo = null;
+let coleccion = null;     // colección activa (galería principal o archivo)
+let obrasActuales = [];   // obras de la colección activa
 let renderer, escena, camara;
 const cuadros = [];       // {obra, sala, malla, material, pos, estado, textura}
 const colisionadores = []; // {x1, x2, z1, z2}
@@ -29,6 +31,58 @@ let dentro = false;
 let cargando = 0;
 
 const nombreSala = (id) => catalogo?.salas.find((s) => s.id === id)?.nombre || id;
+
+// Colecciones (galerías): la principal enlazará la web de María con su
+// selección final cuando la decida; el Archivo 2023 conserva las 50 obras
+// originales. Cada obra declara en obras.json en qué colecciones está.
+const COLECCION_DEFECTO = "principal";
+function resolverColeccion(id) {
+  const lista = catalogo.colecciones?.length ? catalogo.colecciones
+    : [{ id: COLECCION_DEFECTO, nombre: "Galería principal" }];
+  coleccion = lista.find((c) => c.id === id)
+    || lista.find((c) => c.id === COLECCION_DEFECTO) || lista[0];
+  obrasActuales = catalogo.obras.filter((o) =>
+    (o.colecciones || [COLECCION_DEFECTO]).includes(coleccion.id));
+  return coleccion;
+}
+const salasConObras = () => catalogo.salas.filter((sala) =>
+  obrasActuales.some((o) => o.sala === sala.id));
+function urlColeccion(id, extra = {}) {
+  const params = new URLSearchParams(extra);
+  if (id !== COLECCION_DEFECTO) params.set("coleccion", id);
+  const qs = params.toString();
+  return qs ? `?${qs}` : "./";
+}
+function construirSelectoresColeccion() {
+  const lista = catalogo.colecciones?.length ? catalogo.colecciones
+    : [{ id: COLECCION_DEFECTO, nombre: "Galería principal" }];
+  for (const [idContenedor, extra] of [
+      ["colecciones-portada", {}], ["menu-colecciones", {}],
+      ["colecciones-2d", { vista2d: "1" }]]) {
+    const contenedor = $(idContenedor);
+    if (!contenedor) continue;
+    for (const c of lista) {
+      const enlace = document.createElement("a");
+      enlace.href = urlColeccion(c.id, extra);
+      enlace.textContent = c.nombre;
+      if (c.id === coleccion.id) enlace.setAttribute("aria-current", "page");
+      contenedor.append(enlace);
+    }
+  }
+  const esArchivo = coleccion.id !== COLECCION_DEFECTO;
+  document.title = esArchivo
+    ? `${coleccion.nombre} — María Nedelkova Ivanova`
+    : "María Nedelkova Ivanova — Galería 3D";
+  $("portada-titulo").textContent = esArchivo
+    ? `${coleccion.nombre} de María Nedelkova Ivanova`
+    : "Galería de María Nedelkova Ivanova";
+  if (coleccion.descripcion) {
+    $("portada-descripcion").textContent =
+      `${coleccion.descripcion} ${obrasActuales.length} obras en ` +
+      `${salasConObras().length} salas, para recorrer en primera persona, como en un museo.`;
+  }
+  $("vista2d-titulo").textContent = `Obras — ${coleccion.nombre}`;
+}
 const baseFichero = (f) => f.replace(/\.[^.]+$/, "");
 function urlObra(obra, tamano) {
   if (catalogo.derivados) return `images/optimizadas/${baseFichero(obra.fichero)}-${tamano}.webp`;
@@ -198,7 +252,7 @@ function huecos(sala, cuantas) {
 function colgarObras() {
   const matMarco = new THREE.MeshStandardMaterial({ color: 0x3a2c1c, roughness: 0.55, metalness: 0.15 });
   for (const sala of SALAS) {
-    const obras = catalogo.obras.filter((o) => o.sala === sala.id);
+    const obras = obrasActuales.filter((o) => o.sala === sala.id);
     const sitios = huecos(sala, obras.length);
     obras.forEach((obra, i) => {
       const sitio = sitios[i];
@@ -358,7 +412,7 @@ function construir2D() {
   vista2dConstruida = true;
   const filtros = $("filtros-2d");
   const rejilla = $("rejilla-2d");
-  const opciones = [{ id: "", nombre: "Todas" }, ...catalogo.salas];
+  const opciones = [{ id: "", nombre: "Todas" }, ...salasConObras()];
   for (const opcion of opciones) {
     const boton = document.createElement("button");
     boton.type = "button";
@@ -373,7 +427,7 @@ function construir2D() {
     });
     filtros.append(boton);
   }
-  for (const obra of catalogo.obras) {
+  for (const obra of obrasActuales) {
     const figura = document.createElement("figure");
     figura.className = "tarjeta";
     figura.dataset.sala = obra.sala;
@@ -472,8 +526,11 @@ function prepararControles() {
 
 // ---------- Arranque ----------
 async function iniciar() {
+  const params = new URLSearchParams(location.search);
   try {
     catalogo = await (await fetch("obras.json")).json();
+    resolverColeccion(params.get("coleccion"));
+    construirSelectoresColeccion();
   } catch {
     $("aviso-webgl").hidden = false;
     $("aviso-webgl").textContent = "No se ha podido cargar el catálogo de obras (obras.json).";
@@ -502,7 +559,7 @@ async function iniciar() {
   prepararControles();
 
   const menu = $("menu-salas");
-  for (const sala of catalogo.salas) {
+  for (const sala of salasConObras()) {
     const boton = document.createElement("button");
     boton.type = "button";
     boton.textContent = sala.nombre;
@@ -529,7 +586,15 @@ async function iniciar() {
     $("vista-2d").hidden = true;
     if (!dentro) entrar();
   });
-  $("btn-salas").addEventListener("click", () => { menu.hidden = !menu.hidden; });
+  $("btn-salas").addEventListener("click", () => {
+    $("menu-colecciones").hidden = true;
+    menu.hidden = !menu.hidden;
+  });
+  $("btn-colecciones").addEventListener("click", () => {
+    menu.hidden = true;
+    const menuColecciones = $("menu-colecciones");
+    menuColecciones.hidden = !menuColecciones.hidden;
+  });
   $("btn-ayuda").addEventListener("click", () => {
     document.exitPointerLock?.();
     $("ayuda").showModal();
@@ -544,8 +609,8 @@ async function iniciar() {
     renderer.setSize(innerWidth, innerHeight);
   });
 
-  // Enlace directo a una sala: ?sala=retratos (y ?vista2d=1 para el listado)
-  const params = new URLSearchParams(location.search);
+  // Enlace directo a una sala: ?sala=retratos (y ?vista2d=1 para el listado);
+  // ?coleccion=archivo-2023 abre el Archivo 2023, la raíz es la principal.
   if (params.get("sala")) { irASala(params.get("sala")); entrar(); document.exitPointerLock?.(); }
   if (params.get("vista2d")) abrir2D();
   if (params.get("yaw")) jugador.yaw = Number(params.get("yaw"));
@@ -560,14 +625,16 @@ async function iniciar() {
     camara.position.copy(jugador.pos);
     camara.rotation.y = jugador.yaw;
     camara.rotation.x = jugador.pitch;
-    $("sala-actual").textContent = nombreSala(salaActual().id);
+    $("sala-actual").textContent = coleccion.id === COLECCION_DEFECTO
+      ? nombreSala(salaActual().id)
+      : `${coleccion.nombre} · ${nombreSala(salaActual().id)}`;
     temporizadorTexturas += dt;
     if (temporizadorTexturas > 0.4) { temporizadorTexturas = 0; gestionarTexturas(); }
     renderer.render(escena, camara);
   });
 
   // Para pruebas locales desde la consola.
-  window.__galeria = { jugador, cuadros, irASala, entrar };
+  window.__galeria = { jugador, cuadros, irASala, entrar, coleccion, obrasActuales };
 }
 
 iniciar();

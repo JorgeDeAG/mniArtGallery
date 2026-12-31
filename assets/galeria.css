@@ -121,3 +121,26 @@ dialog p, dialog li { color: var(--texto-suave); line-height: 1.55; }
   #hud-botones button { padding: 0.4rem 0.7rem; font-size: 0.85rem; }
   .portada-caja { padding: 1.4rem 1.1rem; }
 }
+
+/* Selector de galería (colección) */
+#colecciones-portada, #colecciones-2d {
+  display: flex; gap: 0.45rem; justify-content: center; flex-wrap: wrap; margin: 0.9rem 0 0.2rem;
+}
+#colecciones-2d { justify-content: flex-start; margin: 0; }
+#colecciones-portada a, #colecciones-2d a, #menu-colecciones a {
+  color: var(--texto); text-decoration: none; cursor: pointer;
+  background: rgba(38, 33, 26, 0.92); border: 1px solid var(--borde);
+  border-radius: 999px; padding: 0.5rem 1.1rem; text-align: center;
+}
+#colecciones-portada a:hover, #colecciones-2d a:hover, #menu-colecciones a:hover,
+#colecciones-portada a:focus-visible, #colecciones-2d a:focus-visible, #menu-colecciones a:focus-visible {
+  border-color: var(--acento); outline: none;
+}
+#colecciones-portada a[aria-current="page"], #colecciones-2d a[aria-current="page"],
+#menu-colecciones a[aria-current="page"] {
+  background: var(--acento); color: #1c1710; font-weight: bold; border-color: var(--acento);
+}
+#menu-colecciones {
+  position: absolute; top: 3.6rem; right: 0.8rem; display: flex; flex-direction: column; gap: 0.4rem;
+  pointer-events: auto;
+}
