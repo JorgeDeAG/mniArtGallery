@@ -1,3 +1,83 @@
-<html lang="es" dir="ltr"><!-- Mirrored from localhost:9966/ by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 29 Aug 2023 17:39:19 GMT --><head><title>María Nedelkova Ivanova</title><meta charset="utf-8"></head><body style="margin: 0px; padding: 0px;"><script src="index.js"></script><canvas width="1035" height="933" style="border: 0px; margin: 0px; padding: 0px; top: 0px; left: 0px; position: absolute; width: 1035px; height: 933px;"></canvas>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Punto y apArte — Galería de María Nedelkova Ivanova</title>
+<meta name="description" content="Galería virtual 3D de la obra de María Nedelkova Ivanova (Punto y apArte): paisajes, retratos, modelo al natural y bodegones. Recórrela en primera persona o mírala en 2D.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Punto y apArte — Galería de María Nedelkova Ivanova">
+<meta property="og:description" content="Recorre en 3D las salas de paisajes, retratos, modelo al natural y bodegones de María Nedelkova Ivanova.">
+<meta property="og:image" content="images/ermita.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/galeria.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="escena" aria-label="Galería 3D. Usa las teclas W A S D y el ratón para moverte, o el botón Ver en 2D."></canvas>
 
-</body></html>
+<header id="hud" hidden>
+  <div id="sala-actual" aria-live="polite"></div>
+  <nav id="hud-botones">
+    <button id="btn-salas" type="button">Salas</button>
+    <button id="btn-2d" type="button">Ver en 2D</button>
+    <button id="btn-ayuda" type="button">Ayuda</button>
+  </nav>
+  <div id="menu-salas" hidden></div>
+  <div id="carga" hidden><span id="carga-texto">Cargando obras…</span><div id="carga-barra"><div id="carga-relleno"></div></div></div>
+</header>
+
+<div id="joystick" hidden aria-hidden="true"><div id="joystick-pomo"></div></div>
+
+<section id="portada">
+  <div class="portada-caja">
+    <p class="portada-marca">Punto y apArte</p>
+    <h1>Galería de María Nedelkova Ivanova</h1>
+    <p>Cuatro salas —bodegones, paisajes, retratos y modelo al natural— para
+       recorrer en primera persona, como en un museo.</p>
+    <p class="portada-controles" id="texto-controles">
+      Escritorio: haz clic para mirar con el ratón, muévete con
+      <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> o las flechas,
+      corre con <kbd>Mayús</kbd> y sal con <kbd>Esc</kbd>.
+    </p>
+    <div class="portada-acciones">
+      <button id="btn-entrar" type="button" class="principal">Entrar a la galería</button>
+      <button id="btn-entrar-2d" type="button">Ver las obras en 2D</button>
+    </div>
+    <p id="aviso-webgl" class="aviso" hidden>Tu navegador no ha podido iniciar
+       el 3D (WebGL). Puedes ver todas las obras en la vista 2D.</p>
+  </div>
+</section>
+
+<section id="vista-2d" hidden aria-label="Obras en 2D">
+  <header class="vista2d-cabecera">
+    <h2>Obras</h2>
+    <div id="filtros-2d" role="group" aria-label="Filtrar por sala"></div>
+    <button id="btn-cerrar-2d" type="button">Volver a la galería 3D</button>
+  </header>
+  <div id="rejilla-2d"></div>
+</section>
+
+<dialog id="ficha" aria-labelledby="ficha-titulo">
+  <button id="ficha-cerrar" type="button" aria-label="Cerrar ficha">×</button>
+  <img id="ficha-img" alt="">
+  <h3 id="ficha-titulo"></h3>
+  <p id="ficha-datos"></p>
+</dialog>
+
+<dialog id="ayuda" aria-labelledby="ayuda-titulo">
+  <h3 id="ayuda-titulo">Cómo moverte</h3>
+  <ul>
+    <li><strong>Escritorio:</strong> clic en la escena para capturar el ratón y mirar; <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> o flechas para andar; <kbd>Mayús</kbd> para correr; <kbd>Esc</kbd> para soltar el ratón.</li>
+    <li><strong>Móvil:</strong> joystick izquierdo para andar y arrastra con el dedo para mirar. También puedes tocar el suelo para ir a ese punto.</li>
+    <li><strong>Salas:</strong> el botón «Salas» te lleva directamente a cada sala.</li>
+    <li><strong>Obras:</strong> toca un cuadro para ver su ficha; «Ver en 2D» muestra el listado completo.</li>
+  </ul>
+  <button id="ayuda-cerrar" type="button" class="principal">Entendido</button>
+</dialog>
+
+<script type="module" src="assets/galeria.js"></script>
+</body>
+</html>

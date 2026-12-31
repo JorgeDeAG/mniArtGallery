@@ -1,0 +1,531 @@
+{
+  "artista": "Punto y apArte",
+  "nombre": "María Nedelkova Ivanova",
+  "derivados": false,
+  "salas": [
+    {
+      "id": "bodegones",
+      "nombre": "Bodegones"
+    },
+    {
+      "id": "paisajes",
+      "nombre": "Paisajes"
+    },
+    {
+      "id": "retratos",
+      "nombre": "Retratos"
+    },
+    {
+      "id": "modelo",
+      "nombre": "Modelo al natural"
+    }
+  ],
+  "obras": [
+    {
+      "titulo": "La Ermita",
+      "fichero": "ermita.jpg",
+      "sala": "paisajes",
+      "ancho": 2222,
+      "alto": 3102,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Cerro del Telégrafo 1",
+      "fichero": "cerro1.jpg",
+      "sala": "paisajes",
+      "ancho": 1936,
+      "alto": 2748,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Cerro del Telégrafo 2",
+      "fichero": "cerro2.jpg",
+      "sala": "paisajes",
+      "ancho": 2205,
+      "alto": 3086,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Casa en el lago",
+      "fichero": "casaLago.jpg",
+      "sala": "paisajes",
+      "ancho": 3120,
+      "alto": 2041,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Paisaje invernal",
+      "fichero": "invierno.jpg",
+      "sala": "paisajes",
+      "ancho": 2355,
+      "alto": 1539,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Paisaje invernal 2",
+      "fichero": "invierno2.jpg",
+      "sala": "paisajes",
+      "ancho": 2932,
+      "alto": 1880,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Lago",
+      "fichero": "lago.jpg",
+      "sala": "paisajes",
+      "ancho": 3836,
+      "alto": 2469,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Playa",
+      "fichero": "playa.jpg",
+      "sala": "paisajes",
+      "ancho": 3768,
+      "alto": 2436,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Postes teléfono",
+      "fichero": "postes.jpg",
+      "sala": "paisajes",
+      "ancho": 2398,
+      "alto": 3613,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Mujer tumbada",
+      "fichero": "tumbada.jpg",
+      "sala": "modelo",
+      "ancho": 1440,
+      "alto": 1795,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Cerezas",
+      "fichero": "cerezas.jpg",
+      "sala": "bodegones",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Martín 1",
+      "fichero": "martin1.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Martín 2",
+      "fichero": "martin2.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Sofía 1",
+      "fichero": "sofia1.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Sofía 2",
+      "fichero": "sofia2.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Leia",
+      "fichero": "leia.jpg",
+      "sala": "retratos",
+      "ancho": 3783,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 1",
+      "fichero": "retrato1.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 2",
+      "fichero": "retrato2.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 3",
+      "fichero": "retrato3.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 4",
+      "fichero": "retrato4.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 5",
+      "fichero": "retrato5.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 6",
+      "fichero": "retrato6.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 7",
+      "fichero": "retrato7.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 8",
+      "fichero": "retrato8.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 9",
+      "fichero": "retrato9.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 10",
+      "fichero": "retrato10.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 11",
+      "fichero": "retrato11.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Retrato 12",
+      "fichero": "retrato12.jpg",
+      "sala": "retratos",
+      "ancho": 2623,
+      "alto": 3025,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Rali",
+      "fichero": "rali.jpg",
+      "sala": "retratos",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Angel",
+      "fichero": "angel.jpg",
+      "sala": "retratos",
+      "ancho": 2622,
+      "alto": 3497,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Playa 2",
+      "fichero": "playa2.jpg",
+      "sala": "paisajes",
+      "ancho": 4032,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Playa 3",
+      "fichero": "playa3.jpg",
+      "sala": "paisajes",
+      "ancho": 2244,
+      "alto": 2244,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 1",
+      "fichero": "modelo1.jpg",
+      "sala": "modelo",
+      "ancho": 3024,
+      "alto": 3780,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 2",
+      "fichero": "modelo2.jpg",
+      "sala": "modelo",
+      "ancho": 4032,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 3",
+      "fichero": "modelo3.jpg",
+      "sala": "modelo",
+      "ancho": 3629,
+      "alto": 2749,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 4",
+      "fichero": "modelo4.jpg",
+      "sala": "modelo",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 5",
+      "fichero": "modelo5.jpg",
+      "sala": "modelo",
+      "ancho": 2803,
+      "alto": 3939,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 6",
+      "fichero": "modelo6.jpg",
+      "sala": "modelo",
+      "ancho": 4032,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 7",
+      "fichero": "modelo7.jpg",
+      "sala": "modelo",
+      "ancho": 3527,
+      "alto": 2591,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 8",
+      "fichero": "modelo8.jpg",
+      "sala": "modelo",
+      "ancho": 4032,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 9",
+      "fichero": "modelo9.jpg",
+      "sala": "modelo",
+      "ancho": 2328,
+      "alto": 3017,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 10",
+      "fichero": "modelo10.JPG",
+      "sala": "modelo",
+      "ancho": 2690,
+      "alto": 2919,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 11",
+      "fichero": "modelo11.jpg",
+      "sala": "modelo",
+      "ancho": 3024,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 12",
+      "fichero": "modelo12.jpg",
+      "sala": "modelo",
+      "ancho": 3024,
+      "alto": 3024,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Modelo 13",
+      "fichero": "modelo13.jpg",
+      "sala": "modelo",
+      "ancho": 3807,
+      "alto": 2534,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Pájaros",
+      "fichero": "pajaros.jpg",
+      "sala": "paisajes",
+      "ancho": 4012,
+      "alto": 2680,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Fruta",
+      "fichero": "fruta.jpg",
+      "sala": "bodegones",
+      "ancho": 3432,
+      "alto": 2944,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Fruta 2",
+      "fichero": "fruta2.jpg",
+      "sala": "bodegones",
+      "ancho": 3384,
+      "alto": 2448,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Fruta 3",
+      "fichero": "fruta3.jpg",
+      "sala": "bodegones",
+      "ancho": 3024,
+      "alto": 4032,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    },
+    {
+      "titulo": "Ventana",
+      "fichero": "ventana.jpg",
+      "sala": "paisajes",
+      "ancho": 2792,
+      "alto": 1952,
+      "tecnica": "",
+      "medidas": "",
+      "anio": ""
+    }
+  ],
+  "pendientes": [
+    {
+      "fichero": "IMG_2401.jpg",
+      "nota": "Sin catalogar: falta título y sala. No se expone."
+    }
+  ]
+}
