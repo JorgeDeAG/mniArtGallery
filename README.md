@@ -1,4 +1,4 @@
-# Punto y apArte — Galería 3D de María Nedelkova Ivanova
+# María Nedelkova Ivanova — Galería 3D
 
 Galería virtual en primera persona con la obra de María: cuatro salas
 (bodegones, paisajes, retratos y modelo al natural), 50 obras con cartela,

@@ -1,4 +1,4 @@
-// Galería 3D de Punto y apArte — Three.js sin build.
+// Galería 3D de María Nedelkova Ivanova — Three.js sin build.
 // El catálogo vive en obras.json: añadir una obra es subir la foto a
 // images/ y añadir una entrada con título, fichero y sala.
 import * as THREE from "three";
